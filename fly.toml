@@ -1,22 +1,23 @@
-# Fly.io config for the Animation Platform gateway load mock.
-# App names are global on Fly: if "flyiotest-tap" is taken, change it here
-# (and in the scripts' -App default) or let `fly launch` pick one.
-app = "flyiotest-tap"
-primary_region = "iad"
+# fly.toml app configuration file generated for flyiotest-9oq7nq on 2026-07-12T18:05:37Z
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'flyiotest-9oq7nq'
+primary_region = 'yyz'
 
 [build]
 
 [env]
-  DB_LATENCY_MS = "6"
+  DB_LATENCY_MS = '6'
 
 [http_service]
   internal_port = 8080
   force_https = true
-  # Scale to zero when idle so the trial credit is only spent while testing.
-  auto_stop_machines = "stop"
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 0
 
 [[vm]]
-  size = "shared-cpu-1x"
-  memory = "256mb"
+  size = 'shared-cpu-1x'
+  memory = '256mb'
